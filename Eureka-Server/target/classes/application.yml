@@ -1,0 +1,21 @@
+server:
+  port: 8761
+
+eureka:
+  instance:
+    hostname: localhost
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+    service-url:
+      defaultZone: http://${eureka.instance.hostname}:${server.port}/eureka/
+  server:
+    # Désactiver le mode self-preservation pour le développement
+    enable-self-preservation: false
+    # Réduire le temps d'attente avant expiration (en millisecondes)
+    eviction-interval-timer-in-ms: 5000
+
+spring:
+  application:
+    name: eureka-server
+

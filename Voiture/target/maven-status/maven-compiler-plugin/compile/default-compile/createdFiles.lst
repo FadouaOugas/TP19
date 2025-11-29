@@ -1,0 +1,4 @@
+com\example\voiture\controller\VoitureController.class
+com\example\voiture\model\Voiture.class
+com\example\voiture\repository\VoitureRepository.class
+com\example\voiture\VoitureApplication.class
