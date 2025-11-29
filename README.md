@@ -81,5 +81,5 @@ TP19/
 ![alt text](image.png)
 *Capture d'écran du dashboard Eureka montrant les trois services enregistrés (SERVICE-CLIENT, SERVICE-VOITURE, et gateway) avec le statut UP.*
 
-![alt text](image-1.png)
+![alt text](image-2.png)
 *Capture d'écran des tests des endpoints via la Gateway et les microservices directs, confirmant le bon fonctionnement du routage.*
